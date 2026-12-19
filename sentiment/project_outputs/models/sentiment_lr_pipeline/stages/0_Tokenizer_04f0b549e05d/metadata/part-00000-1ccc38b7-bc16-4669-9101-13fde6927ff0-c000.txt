@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.Tokenizer","timestamp":1795334028131,"sparkVersion":"4.0.4","uid":"Tokenizer_04f0b549e05d","paramMap":{"inputCol":"clean","outputCol":"tokens"},"defaultParamMap":{"outputCol":"Tokenizer_04f0b549e05d__output"}}

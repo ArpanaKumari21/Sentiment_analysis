@@ -1,0 +1,4 @@
+Model,Accuracy,F1,Precision,Recall,AUC,Train time (s)
+Logistic Regression,0.8217,0.821,0.8255,0.8217,0.8663,67.4
+Naive Bayes,0.7521,0.7519,0.7523,0.7521,0.5675,25.9
+Linear SVM,0.8134,0.8126,0.8174,0.8134,0.8658,77.4
